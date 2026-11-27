@@ -1,0 +1,53 @@
+{
+  "peers": [
+    "island-a",
+    "island-b",
+    "bay",
+    "planner",
+    "tech"
+  ],
+  "tools": [
+    {
+      "id": "G-6",
+      "profiles": [
+        "flat",
+        "round"
+      ]
+    },
+    {
+      "id": "G-7",
+      "profiles": [
+        "round"
+      ]
+    }
+  ],
+  "bays": [
+    {
+      "id": "X1",
+      "load_limit_kg": 20,
+      "profiles": [
+        "flat",
+        "round"
+      ]
+    },
+    {
+      "id": "X2",
+      "load_limit_kg": 12,
+      "profiles": [
+        "flat"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "P-flat",
+      "profile": "flat",
+      "piece_mass_kg": 8
+    },
+    {
+      "id": "P-round",
+      "profile": "round",
+      "piece_mass_kg": 15
+    }
+  ]
+}
