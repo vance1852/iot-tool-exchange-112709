@@ -19,8 +19,10 @@
 {"offset":18,"peer":"bay","kind":"dock_state","body":{"dock":"X2","pin":"closed","load_kg":2,"state_ms":700}}
 {"offset":19,"peer":"island-b","kind":"arm_state","body":{"boot":3,"tool":"G-6","lock":"closed","piece":"P02","load_kg":14,"state_ms":800}}
 {"offset":20,"peer":"island-b","kind":"clamp_test","body":{"order":"O22","piece":"P02","tool":"G-6","profile":"round","fit":"ok","state_ms":850}}
-{"offset":21,"peer":"planner","kind":"request_tool","body":{"order":"O24","island":"island-a","tool":"G-6","at_ms":910}}
-{"offset":22,"peer":"planner","kind":"request_tool","body":{"order":"O23","island":"island-b","tool":"G-7","at_ms":920}}
-{"offset":23,"peer":"island-a","kind":"arm_state","body":{"boot":1,"tool":"G-7","lock":"closed","piece":null,"state_ms":930}}
-{"offset":24,"peer":"bay","kind":"dock_state","body":{"dock":"X1","pin":"closed","load_kg":8,"state_ms":940}}
-{"offset":25,"peer":"bay","kind":"dock_state","body":{"dock":"X2","pin":"open","load_kg":0,"state_ms":950}}
+{"offset":21,"peer":"planner","kind":"work_order","body":{"order":"O24","island":"island-a","product":"P-flat","piece":"P03"}}
+{"offset":22,"peer":"planner","kind":"work_order","body":{"order":"O23","island":"island-b","product":"P-round","piece":"P04"}}
+{"offset":23,"peer":"planner","kind":"request_tool","body":{"order":"O24","island":"island-a","tool":"G-6","at_ms":910}}
+{"offset":24,"peer":"planner","kind":"request_tool","body":{"order":"O23","island":"island-b","tool":"G-7","at_ms":920}}
+{"offset":25,"peer":"island-a","kind":"arm_state","body":{"boot":1,"tool":"G-7","lock":"closed","piece":null,"state_ms":930}}
+{"offset":26,"peer":"bay","kind":"dock_state","body":{"dock":"X1","pin":"closed","load_kg":8,"state_ms":940}}
+{"offset":27,"peer":"bay","kind":"dock_state","body":{"dock":"X2","pin":"open","load_kg":0,"state_ms":950}}
